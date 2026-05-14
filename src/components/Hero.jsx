@@ -35,7 +35,7 @@ export default function Hero() {
 
       <div className="max-w-6xl mx-auto px-6 py-32 grid md:grid-cols-2 gap-16 items-center">
         {/* Text */}
-        <div className="space-y-8">
+        <div className="space-y-8 hero-mobile-center">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-cyan-500/20 bg-cyan-500/5">
             <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
             <span className="text-xs font-medium text-cyan-300/70" style={{ fontFamily: 'Lexend, sans-serif' }}>
@@ -59,7 +59,7 @@ export default function Hero() {
             Crafting pixel-perfect, highly interactive web experiences with React, Tailwind CSS, and a passion for clean, maintainable code. 1+ year building products at Meon Technologies.
           </p>
 
-          <div className="flex flex-wrap gap-4">
+          <div className="flex flex-wrap gap-4 hero-actions">
             <a href="#projects" className="btn-primary">
               <span>View Projects</span>
             </a>
