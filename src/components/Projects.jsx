@@ -6,7 +6,7 @@ const projects = [
     period: 'Jan 2026',
     desc: 'Multi-step onboarding flow capturing user details and managing document uploads across multiple pages for Canara Bank Securities.',
     tags: ['HTML', 'CSS3', 'JavaScript (jQuery)', 'OCR'],
-    link: null,
+    link: 'https://live.meon.co.in/canmoney/individual',
     color: '#00e5ff',
     icon: '🏦',
     highlights: [
@@ -20,7 +20,7 @@ const projects = [
     period: 'Aug 2025',
     desc: 'Re-KYC and RA-KYC flows for Univest — a large stock market platform — enabling users to update and resubmit their KYC details seamlessly.',
     tags: ['React.js (Vite)', 'Redux', 'HTML', 'CSS'],
-    link: null,
+    link: 'https://univest.in/',
     color: '#7c3aed',
     icon: '📈',
     highlights: [
@@ -34,7 +34,7 @@ const projects = [
     period: 'Nov 2025',
     desc: 'Web-only static website for Bhumika Trade built with React.js (Vite) and Tailwind CSS for high performance and modern UI.',
     tags: ['React.js', 'Tailwind CSS', 'React Router'],
-    link: null,
+    link: 'https://www.bhumikatrade.com/',
     color: '#f472b6',
     icon: '🏗️',
     highlights: [
@@ -146,7 +146,7 @@ export default function Projects() {
         {/* GitHub CTA */}
         <div className="fade-up text-center mt-14">
           <a
-            href="https://github.com/amritanshu"
+            href="https://github.com/amritanshurai51"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-ghost inline-flex items-center gap-3"

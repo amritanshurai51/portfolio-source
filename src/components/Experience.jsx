@@ -3,6 +3,7 @@ import { useEffect, useRef } from 'react'
 const experiences = [
   {
     company: 'Meon Technologies',
+    link: 'https://meon.co.in/',
     role: 'Frontend Developer',
     period: 'Jan 2025 — Present',
     type: 'Full-time',
@@ -16,6 +17,7 @@ const experiences = [
   },
   {
     company: 'Jspider',
+    link: 'https://jspiders.com/',
     role: 'Java Full Stack Developer (Training)',
     period: 'Oct 2023 — Aug 2024',
     type: 'Training',
@@ -71,7 +73,16 @@ export default function Experience() {
                 <div className="flex-1 glass-card p-6 pb-7">
                   <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
                     <div>
-                      <h3 className="text-xl font-bold text-white" style={{ fontFamily: 'Lexend, sans-serif' }}>{exp.company}</h3>
+                      <h3 className="text-xl font-bold text-white" style={{ fontFamily: 'Lexend, sans-serif' }}>
+                        <a
+                          href={exp.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:text-cyan-300 transition-colors"
+                        >
+                          {exp.company}
+                        </a>
+                      </h3>
                       <p className="text-sm font-medium mt-0.5" style={{ color: exp.color, fontFamily: 'Lexend, sans-serif' }}>{exp.role}</p>
                     </div>
                     <div className="text-right">

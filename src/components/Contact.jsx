@@ -40,14 +40,14 @@ export default function Contact() {
               {
                 icon: '💼',
                 label: 'LinkedIn',
-                value: 'linkedin.com/in/amritanshu',
-                href: 'https://linkedin.com/in/amritanshu-rai',
+                value: 'linkedin.com/in/amritanshu-rai-6b6421243',
+                href: 'https://www.linkedin.com/in/amritanshu-rai-6b6421243',
                 color: '#0a66c2',
               },
               {
                 icon: '🐙',
                 label: 'GitHub',
-                value: 'github.com/amritanshu',
+                value: 'github.com/amritanshurai51',
                 href: 'https://github.com/amritanshurai51',
                 color: '#f472b6',
               },
