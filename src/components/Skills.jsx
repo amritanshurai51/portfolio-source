@@ -2,34 +2,40 @@ import { useEffect, useRef } from 'react'
 
 const skillGroups = [
   {
-    label: 'Languages',
+    label: 'Frontend Technologies',
     icon: '⚡',
     color: '#00e5ff',
-    skills: ['JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'SQL'],
+    skills: ['JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'ReactJS', 'Redux', 'Vite'],
   },
   {
-    label: 'Frameworks & Libraries',
+    label: 'UI Frameworks & Styling',
     icon: '⚛️',
     color: '#7c3aed',
-    skills: ['React.js', 'Redux', 'Bootstrap', 'Material UI', 'Tailwind CSS'],
+    skills: ['Tailwind CSS', 'Material UI', 'Bootstrap', 'Responsive Design', 'Figma (Design-to-Code)'],
   },
   {
-    label: 'Tools & Platforms',
-    icon: '🛠',
-    color: '#f472b6',
-    skills: ['Git', 'GitHub', 'Bitbucket', 'VS Code', 'Postman', 'Figma'],
-  },
-  {
-    label: 'Databases',
-    icon: '🗄',
-    color: '#22d3ee',
-    skills: ['Oracle SQL', 'MySQL'],
-  },
-  {
-    label: 'Concepts',
+    label: 'API & Integration',
     icon: '🔗',
     color: '#a78bfa',
-    skills: ['RESTful APIs', 'Responsive Design', 'KYC Workflows', 'Component Architecture', 'OCR Integration'],
+    skills: ['RESTful API Integration', 'Postman', 'Axios/Fetch', 'DigiLocker Integration', 'OCR Integration'],
+  },
+  {
+    label: 'Developer Tools & Version Control',
+    icon: '🛠',
+    color: '#f472b6',
+    skills: ['VS Code', 'Git', 'GitHub', 'Bitbucket', 'IntelliJ IDEA', 'Eclipse'],
+  },
+  {
+    label: 'Database',
+    icon: '🗄',
+    color: '#22d3ee',
+    skills: ['SQL', 'Oracle SQL'],
+  },
+  {
+    label: 'Currently Learning',
+    icon: '📚',
+    color: '#f59e0b',
+    skills: ['Node.js', 'TypeScript (Advanced)', 'Jest', 'React Testing Library'],
   },
 ]
 
