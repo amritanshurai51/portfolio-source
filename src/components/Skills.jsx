@@ -5,25 +5,37 @@ const skillGroups = [
     label: 'Frontend Technologies',
     icon: '⚡',
     color: '#00e5ff',
-    skills: ['JavaScript', 'TypeScript', 'HTML5', 'CSS3', 'ReactJS', 'Redux', 'Vite'],
+    skills: ['React.js', 'Next.js', 'TypeScript', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Vite'],
   },
   {
-    label: 'UI Frameworks & Styling',
+    label: 'State Management',
+    icon: '🔄',
+    color: '#34d399',
+    skills: ['Redux', 'Redux Toolkit', 'Context API'],
+  },
+  {
+    label: 'UI & Responsive Design',
     icon: '⚛️',
     color: '#7c3aed',
-    skills: ['Tailwind CSS', 'Material UI', 'Bootstrap', 'Responsive Design', 'Figma (Design-to-Code)'],
+    skills: ['Tailwind CSS', 'Material UI', 'Bootstrap', 'Responsive Web Design', 'Accessibility', 'Figma (Design-to-Code)'],
   },
   {
     label: 'API & Integration',
     icon: '🔗',
     color: '#a78bfa',
-    skills: ['RESTful API Integration', 'Postman', 'Axios/Fetch', 'DigiLocker Integration', 'OCR Integration'],
+    skills: ['RESTful APIs', 'WebSockets', 'Axios', 'Fetch API', 'Postman', 'DigiLocker Integration', 'OCR Integration'],
   },
   {
-    label: 'Developer Tools & Version Control',
+    label: 'Testing & Performance',
+    icon: '🧪',
+    color: '#60a5fa',
+    skills: ['Jest', 'React Testing Library', 'Performance Optimization', 'Debugging'],
+  },
+  {
+    label: 'Developer Tools & DevOps',
     icon: '🛠',
     color: '#f472b6',
-    skills: ['VS Code', 'Git', 'GitHub', 'Bitbucket', 'IntelliJ IDEA', 'Eclipse'],
+    skills: ['Git', 'GitHub', 'Bitbucket', 'Docker', 'CI/CD Pipelines', 'VS Code', 'IntelliJ IDEA', 'Eclipse'],
   },
   {
     label: 'Database',
@@ -32,10 +44,10 @@ const skillGroups = [
     skills: ['SQL', 'Oracle SQL'],
   },
   {
-    label: 'Currently Learning',
-    icon: '📚',
-    color: '#f59e0b',
-    skills: ['Node.js', 'TypeScript (Advanced)', 'Jest', 'React Testing Library'],
+    label: 'Additional Skills',
+    icon: '💡',
+    color: '#fb923c',
+    skills: ['Frontend System Design', 'Web Security Fundamentals', 'Agile/Scrum', 'Node.js', 'Python', 'Express.js'],
   },
 ]
 
@@ -57,10 +69,10 @@ export default function Skills() {
       <div className="max-w-6xl mx-auto px-6">
         {/* Heading */}
         <div className="fade-up text-center mb-16">
-          <p className="text-xs tracking-widest text-cyan-400/60 uppercase mb-3" style={{ fontFamily: 'Lexend, sans-serif' }}>
+          <p className="text-xs tracking-widest text-accent-cyan uppercase mb-3" style={{ fontFamily: 'Lexend, sans-serif' }}>
             What I Work With
           </p>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white" style={{ fontFamily: 'Lexend, sans-serif' }}>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-heading" style={{ fontFamily: 'Lexend, sans-serif' }}>
             Technical <span className="grad-text">Skills</span>
           </h2>
           <div className="w-20 h-px bg-gradient-to-r from-transparent via-cyan-400 to-transparent mx-auto mt-5" />
@@ -80,7 +92,7 @@ export default function Skills() {
                 >
                   {group.icon}
                 </div>
-                <h3 className="font-semibold text-white/80 text-sm" style={{ fontFamily: 'Lexend, sans-serif' }}>
+                <h3 className="font-semibold text-secondary text-sm" style={{ fontFamily: 'Lexend, sans-serif' }}>
                   {group.label}
                 </h3>
               </div>

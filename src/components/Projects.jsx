@@ -2,6 +2,19 @@ import { useEffect, useRef } from 'react'
 
 const projects = [
   {
+    title: 'OZEN — AI-Powered Skincare Platform',
+    desc: 'Built a full-stack AI-powered platform for personalized skincare and grooming recommendations using React.js, FastAPI, and Claude’s multimodal API.',
+    tags: ['React.js', 'Python', 'FastAPI', 'Claude API', 'Supabase', 'Stripe', 'Docker'],
+    link: 'https://www.ozen.ae/',
+    color: '#34d399',
+    icon: '✨',
+    highlights: [
+      'Supabase authentication, user profiles, and AI scan storage',
+      'Stripe payments and webhooks for credit-based AI scans',
+      'Containerized with Docker for deployment on Railway',
+    ],
+  },
+  {
     title: 'Canara Bank Securities Ltd.',
     period: 'Jan 2026',
     desc: 'Multi-step onboarding flow capturing user details and managing document uploads across multiple pages for Canara Bank Securities.',
@@ -64,14 +77,14 @@ export default function Projects() {
 
       <div className="max-w-6xl mx-auto px-6">
         <div className="fade-up text-center mb-16">
-          <p className="text-xs tracking-widest text-pink-400/60 uppercase mb-3" style={{ fontFamily: 'Lexend, sans-serif' }}>What I've Built</p>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white" style={{ fontFamily: 'Lexend, sans-serif' }}>
+          <p className="text-xs tracking-widest text-accent-pink uppercase mb-3" style={{ fontFamily: 'Lexend, sans-serif' }}>What I've Built</p>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-heading" style={{ fontFamily: 'Lexend, sans-serif' }}>
             Featured <span className="grad-text">Projects</span>
           </h2>
           <div className="w-20 h-px bg-gradient-to-r from-transparent via-pink-400 to-transparent mx-auto mt-5" />
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <div className="grid md:grid-cols-2 gap-7">
           {projects.map((p, i) => (
             <div
               key={p.title}
@@ -87,7 +100,7 @@ export default function Projects() {
                   {p.icon}
                 </div>
                 <div className="flex gap-2 items-center">
-                  <span className="tag">{p.period}</span>
+                  {p.period && <span className="tag">{p.period}</span>}
                   {p.link ? (
                     <a
                       href={p.link}
@@ -96,13 +109,13 @@ export default function Projects() {
                       className="w-8 h-8 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors"
                       title="View Project"
                     >
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-white/40">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-muted">
                         <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
                       </svg>
                     </a>
                   ) : (
                     <span className="w-8 h-8 flex items-center justify-center rounded-full bg-white/5" title="Private / Client Project">
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-white/20">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-muted">
                         <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/>
                       </svg>
                     </span>
@@ -112,19 +125,19 @@ export default function Projects() {
 
               {/* Title + desc */}
               <h3
-                className="text-lg font-bold text-white mb-2 group-hover:transition-colors duration-300"
+                className="text-lg font-bold text-heading mb-2 group-hover:transition-colors duration-300"
                 style={{ fontFamily: 'Lexend, sans-serif', lineHeight: 1.3 }}
               >
                 {p.title}
               </h3>
-              <p className="text-sm text-white/45 leading-relaxed mb-5 flex-1" style={{ fontFamily: 'Lexend, sans-serif' }}>
+              <p className="text-sm text-muted leading-relaxed mb-5 flex-1" style={{ fontFamily: 'Lexend, sans-serif' }}>
                 {p.desc}
               </p>
 
               {/* Highlights */}
               <ul className="space-y-2 mb-5">
                 {p.highlights.map((h, j) => (
-                  <li key={j} className="flex gap-2 text-xs text-white/40" style={{ fontFamily: 'Lexend, sans-serif' }}>
+                  <li key={j} className="flex gap-2 text-xs text-muted" style={{ fontFamily: 'Lexend, sans-serif' }}>
                     <span className="mt-1 w-1 h-1 rounded-full flex-shrink-0" style={{ background: p.color }} />
                     {h}
                   </li>

@@ -16,16 +16,16 @@ export default function Certifications() {
       />
       <div className="max-w-6xl mx-auto px-6">
         <div className="fade-up text-center mb-16">
-          <p className="text-xs tracking-widest text-pink-400/60 uppercase mb-3" style={{ fontFamily: 'Lexend, sans-serif' }}>
+          <p className="text-xs tracking-widest text-accent-pink uppercase mb-3" style={{ fontFamily: 'Lexend, sans-serif' }}>
             Achievements
           </p>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white" style={{ fontFamily: 'Lexend, sans-serif' }}>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-heading" style={{ fontFamily: 'Lexend, sans-serif' }}>
             <span className="grad-text">Certifications</span>
           </h2>
           <div className="w-20 h-px bg-gradient-to-r from-transparent via-pink-400 to-transparent mx-auto mt-5" />
         </div>
 
-        <div className="fade-up grid grid-cols-2 md:grid-cols-3 gap-5">
+        <div className="fade-up grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
           {certs.map((c, i) => (
             <div
               key={c.name}
@@ -39,7 +39,7 @@ export default function Certifications() {
                 {c.icon}
               </div>
               <span
-                className="text-sm font-medium text-white/70 leading-snug"
+                className="text-sm font-medium text-secondary leading-snug"
                 style={{ fontFamily: 'Lexend, sans-serif' }}
               >
                 {c.name}

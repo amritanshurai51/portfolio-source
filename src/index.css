@@ -5,6 +5,15 @@
 @tailwind utilities;
 
 :root {
+  color-scheme: dark;
+  --heading: #f8fafc;
+  --text: #cbd5e1;
+  --muted: #94a3b8;
+  --nav: rgba(5,11,24,0.94);
+  --card-hover: rgba(255,255,255,0.07);
+  --accent-cyan: #67e8f9;
+  --accent-violet: #c4b5fd;
+  --accent-pink: #f9a8d4;
   --cyan: #00e5ff;
   --violet: #7c3aed;
   --pink: #f472b6;
@@ -19,7 +28,7 @@ html { scroll-behavior: smooth; }
 
 body {
   background: var(--dark);
-  color: #e2e8f0;
+  color: var(--text);
   font-family: 'Lexend', sans-serif;
   overflow-x: hidden;
 }
@@ -61,15 +70,15 @@ body::before {
 
 /* ── Glassmorphism card ── */
 .glass-card {
-  background: rgba(255,255,255,0.04);
-  border: 1px solid rgba(255,255,255,0.08);
+  background: var(--card);
+  border: 1px solid var(--border);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-radius: 20px;
   transition: all 0.4s ease;
 }
 .glass-card:hover {
-  background: rgba(255,255,255,0.07);
+  background: var(--card-hover);
   border-color: rgba(0,229,255,0.3);
   transform: translateY(-4px);
   box-shadow: 0 20px 60px rgba(0,229,255,0.08), 0 0 0 1px rgba(0,229,255,0.1);
@@ -113,13 +122,13 @@ body::before {
   font-family: 'Lexend', sans-serif;
   font-weight: 600;
   font-size: 0.95rem;
-  color: #00e5ff;
+  color: var(--accent-cyan);
   cursor: pointer;
   transition: all 0.3s ease;
 }
 .btn-ghost:hover {
   background: rgba(0,229,255,0.08);
-  border-color: #00e5ff;
+  border-color: var(--accent-cyan);
   box-shadow: 0 0 30px rgba(0,229,255,0.15);
   transform: translateY(-2px);
 }
@@ -130,7 +139,7 @@ body::before {
   font-size: 0.88rem;
   font-weight: 500;
   letter-spacing: 0.5px;
-  color: rgba(226,232,240,0.6);
+  color: var(--text);
   text-decoration: none;
   transition: color 0.2s;
   position: relative;
@@ -145,7 +154,7 @@ body::before {
   background: var(--cyan);
   transition: width 0.3s ease;
 }
-.nav-link:hover { color: #00e5ff; }
+.nav-link:hover { color: var(--accent-cyan); }
 .nav-link:hover::after { width: 100%; }
 
 /* ── Skill pill ── */
@@ -284,3 +293,108 @@ section { position: relative; z-index: 2; }
   to { width: 100%; }
 }
 
+
+/* Shared theme colors keep text readable on both surfaces. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --dark: #f5f7fc;
+  --heading: #0f172a;
+  --text: #334155;
+  --muted: #526079;
+  --card: rgba(255,255,255,0.88);
+  --card-hover: #ffffff;
+  --border: rgba(30,41,59,0.14);
+  --nav: rgba(245,247,252,0.96);
+  --cyan: #0e7490;
+  --accent-cyan: #0e7490;
+  --accent-violet: #6d28d9;
+  --accent-pink: #be185d;
+}
+
+.text-heading { color: var(--heading); }
+.text-secondary { color: var(--text); }
+.text-muted { color: var(--muted); }
+.text-accent-cyan { color: var(--accent-cyan); }
+.text-accent-violet { color: var(--accent-violet); }
+.text-accent-pink { color: var(--accent-pink); }
+.hover\:text-accent-cyan:hover { color: var(--accent-cyan); }
+.nav-surface { background: var(--nav); border-color: var(--border); }
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--heading);
+  background: var(--card);
+  transition: background 0.2s, border-color 0.2s;
+}
+.theme-toggle:hover { background: var(--card-hover); border-color: var(--cyan); }
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+:root[data-theme="light"] .grad-text {
+  background-image: linear-gradient(135deg, #0e7490 0%, #6d28d9 50%, #be185d 100%);
+}
+:root[data-theme="light"] .glow-cyan { text-shadow: none; }
+:root[data-theme="light"] .btn-primary {
+  background: linear-gradient(135deg, #0e7490, #6d28d9);
+}
+:root[data-theme="light"] .btn-primary::after {
+  background: linear-gradient(135deg, #6d28d9, #be185d);
+}
+/* These labels use project-specific inline accent colors in the dark theme. */
+:root[data-theme="light"] .skill-pill,
+:root[data-theme="light"] .tag,
+:root[data-theme="light"] .floating-chip,
+:root[data-theme="light"] .themed-accent {
+  color: var(--accent-violet) !important;
+}
+:root[data-theme="light"] #bubble-canvas { opacity: 0.45; }
+:root[data-theme="light"] .cursor-dot { mix-blend-mode: normal; }
+:root[data-theme="light"] .site-nav { box-shadow: 0 4px 24px rgba(15,23,42,0.06); }
+
+/* Reduce phone typography without shrinking spacing or already-small labels. */
+@media (max-width: 767px) {
+  body, .text-base { font-size: 0.875rem; } /* 16px -> 14px */
+  .text-sm { font-size: 0.8125rem; } /* 14px -> 13px */
+  .text-lg { font-size: 1rem; }
+  .text-xl { font-size: 1.125rem; }
+  .text-2xl { font-size: 1.375rem; }
+  .text-3xl { font-size: 1.625rem; }
+  .text-4xl { font-size: 2rem; }
+  .hero-title { font-size: clamp(2.25rem, 10.5vw, 3.5rem); }
+  .btn-primary, .btn-ghost { font-size: 0.875rem; padding: 12px 24px; }
+  .nav-link { font-size: 0.8125rem; }
+  .mobile-menu .nav-link { font-size: 0.875rem; }
+  .skill-pill { font-size: 0.75rem; }
+  #contact .glass-card.p-10 { padding: 1.25rem; }
+  #experience .flex.gap-8 { gap: 1rem; }
+  #experience .glass-card { min-width: 0; }
+  /* Align the line with the 14px dot, leaving 23px before the card. */
+  #experience .experience-timeline { left: 7px; }
+  .experience-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    width: 100%;
+    text-align: left;
+  }
+  .experience-meta p { margin-top: 0; }
+}
+
+/* Compact hero visual on phones; rings follow the orb's actual dimensions. */
+@media (max-width: 767px) {
+  .hero-orb { width: 11rem; height: 11rem; }
+  .hero-initials { font-size: 3.5rem; }
+  #hero .floating-chip {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.6875rem;
+    white-space: nowrap;
+  }
+}

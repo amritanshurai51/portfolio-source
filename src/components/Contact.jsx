@@ -7,17 +7,17 @@ export default function Contact() {
       />
       <div className="max-w-3xl mx-auto px-6 text-center">
         <div className="fade-up mb-16">
-          <p className="text-xs tracking-widest text-violet-400/60 uppercase mb-3" style={{ fontFamily: 'Lexend, sans-serif' }}>
+          <p className="text-xs tracking-widest text-accent-violet uppercase mb-3" style={{ fontFamily: 'Lexend, sans-serif' }}>
             Let's Work Together
           </p>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white" style={{ fontFamily: 'Lexend, sans-serif' }}>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-heading" style={{ fontFamily: 'Lexend, sans-serif' }}>
             Get In <span className="grad-text">Touch</span>
           </h2>
           <div className="w-20 h-px bg-gradient-to-r from-transparent via-violet-400 to-transparent mx-auto mt-5" />
         </div>
 
         <div className="fade-up glass-card p-10 border-glow">
-          <p className="text-white/50 text-base leading-relaxed mb-10" style={{ fontFamily: 'Lexend, sans-serif' }}>
+          <p className="text-muted text-base leading-relaxed mb-10" style={{ fontFamily: 'Lexend, sans-serif' }}>
             I'm actively looking for new opportunities. Whether you have a project, a question, or just want to say hi — my inbox is always open!
           </p>
 
@@ -66,8 +66,8 @@ export default function Contact() {
                   {icon}
                 </div>
                 <div>
-                  <div className="text-xs text-white/30 mb-0.5" style={{ fontFamily: 'Lexend, sans-serif' }}>{label}</div>
-                  <div className="text-sm font-medium text-white/70" style={{ fontFamily: 'Lexend, sans-serif', wordBreak: 'break-all' }}>
+                  <div className="text-xs text-muted mb-0.5" style={{ fontFamily: 'Lexend, sans-serif' }}>{label}</div>
+                  <div className="text-sm font-medium text-secondary" style={{ fontFamily: 'Lexend, sans-serif', wordBreak: 'break-all' }}>
                     {value}
                   </div>
                 </div>
@@ -80,9 +80,9 @@ export default function Contact() {
           </a>
         </div>
 
-        <div className="fade-up mt-16 text-center text-white/20 text-xs" style={{ fontFamily: 'Lexend, sans-serif' }}>
+        <div className="fade-up mt-16 text-center text-muted text-xs" style={{ fontFamily: 'Lexend, sans-serif' }}>
           <div className="w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent mb-8" />
-          Designed & Built by <span className="text-cyan-400/50">Amritanshu Rai</span> · {new Date().getFullYear()}
+          Designed & Built by <span className="text-accent-cyan">Amritanshu Rai</span> · {new Date().getFullYear()}
         </div>
       </div>
     </section>
